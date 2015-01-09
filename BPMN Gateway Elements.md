@@ -77,6 +77,9 @@ The use case of an event based gateway is to determine an exclusive sequence flo
 </intermediateCatchEvent>
 ```
 
+<h2>The Parallel Gateway</h2>
+The parallel gateway element can be used to run multiple sequence flow branches in parallel. This means that all bpmn elements, which are defined in the branche are executed in a parallel manner.
+
 <h2>The Complex Gateway</h2>
 
 The complex gateway can be used to define a joining or forking behavior by the use of a <code>TransitionEvaluation</code> instance. The <code>TransitionEvaluation</code> interface defines the two methods <code>fork</code> and <code>join</code> to define the fork and join behavior of the complex gateway.
