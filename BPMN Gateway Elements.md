@@ -47,11 +47,11 @@ public interface TransitionEvaluation {
 }
 ```
 
-The XML definition of the complex gateway looks like the following:
+The XML definition of the complex gateway is embedded within the <code>extensionElements<code> element.
 ```xml
 <complexGateway id="complexgateway1" name="complex Gateway">
    <extensionElements>
-      <class>org.arrow.service.impl.WorkflowGatewayTest$CustomTransitionEvaluation1</class>
+      <class>org.arrow.CustomTransitionEvaluation</class>
    </extensionElements>
 </complexGateway>
 ```
