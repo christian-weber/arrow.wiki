@@ -36,13 +36,13 @@ The Arrow framework supports the following set of Gateway elements, defined in t
 <h2>The exclusive Gateway</h2>
 
 ```xml
-    <exclusiveGateway id="exclusivegateway1" name="Exclusive Gateway" />
-    <sequenceFlow sourceRef="exclusivegateway1" targetRef="servicetask2">
-    	<conditionExpression>#var == 1</conditionExpression>
-    </sequenceFlow>
-    <sequenceFlow sourceRef="exclusivegateway1" targetRef="servicetask1">
-    	<conditionExpression>#var == 2</conditionExpression>
-    </sequenceFlow>
+<exclusiveGateway id="exclusivegateway1" name="Exclusive Gateway" />
+<sequenceFlow sourceRef="exclusivegateway1" targetRef="targetElement1">
+   <conditionExpression>#var == 1</conditionExpression>
+</sequenceFlow>
+<sequenceFlow sourceRef="exclusivegateway1" targetRef="targetElement2">
+   <conditionExpression>#var == 2</conditionExpression>
+</sequenceFlow>
 ```
 
 <h2>The Complex Gateway</h2>
