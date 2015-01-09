@@ -37,20 +37,6 @@ The Arrow framework supports the following set of Gateway elements, defined in t
 
 
 public interface TransitionEvaluation {
-    
-    /**
-     * Handles the complex gateway fork.
-     *
-     * @param execution the execution instance
-     * @return boolean
-     */
     void fork(Execution execution);
-
-    /**
-     * Handles the complex gateway join.
-     *
-     * @param execution the execution instance
-     * @return boolean
-     */
     boolean join(Execution execution);
 }
