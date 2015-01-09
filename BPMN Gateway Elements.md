@@ -35,7 +35,7 @@ The Arrow framework supports the following set of Gateway elements, defined in t
 
 <h2>The Complex Gateway</h2>
 
-`a
+``
 public interface TransitionEvaluation {
 
     /**
@@ -54,5 +54,5 @@ public interface TransitionEvaluation {
      */
     boolean join(Execution execution);
 }
-b
-`
+
+``
