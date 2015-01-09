@@ -52,5 +52,5 @@ The Arrow framework supports the following set of Gateway elements, defined in t
      * @return boolean
      */
     boolean join(Execution execution);
-
-}`
+}
+`
