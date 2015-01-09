@@ -47,6 +47,20 @@ The exclusive gateway defines a OR gatter element which can be used to select a 
 </sequenceFlow>
 ```
 
+<h2>The inclusive Gateway</h2>
+
+The inclusive gateway defines an AND/OR gatter element which can be used to select one, multiple of none sequence flow branches out of a set of possible branches. The condition for the sequence flow evaluation is defined as a spring expression within the <code>conditionExpression</code> element of the <code>sequenceFlow</code> element. For further information see <a href="http://docs.spring.io/spring/docs/current/spring-framework-reference/html/expressions.html">SpEL</a>.
+
+```xml
+<inclusiveGateway id="inclusivegateway1" name="Inclusive Gateway" />
+<sequenceFlow sourceRef="inclusivegateway1" targetRef="targetElement1">
+   <conditionExpression>#var == 1</conditionExpression>
+</sequenceFlow>
+<sequenceFlow sourceRef="inclusivegateway1" targetRef="targetElement2">
+   <conditionExpression>#var == 2</conditionExpression>
+</sequenceFlow>
+```
+
 <h2>The Complex Gateway</h2>
 
 The complex gateway can be used to define a joining or forking behavior by the use of a <code>TransitionEvaluation</code> instance. The <code>TransitionEvaluation</code> interface defines the two methods <code>fork</code> and <code>join</code> to define the fork and join behavior of the complex gateway.
