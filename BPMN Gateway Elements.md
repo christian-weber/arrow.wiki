@@ -1,3 +1,5 @@
+<h2>Supported BPMN Elements</h2>
+
 The Arrow framework supports the following set of Gateway elements, defined in the BPMN 2.0 specification.
 
 <table>
@@ -15,18 +17,20 @@ The Arrow framework supports the following set of Gateway elements, defined in t
       <td>Yes</td>
    </tr>
    <tr>
-      <td>2</td>
+      <td>3</td>
       <td>Event based Gateway</td>
       <td>Yes</td>
    </tr>
    <tr>
-      <td>2</td>
+      <td>4</td>
       <td>Parallel Gateway</td>
       <td>Yes</td>
    </tr>
    <tr>
-      <td>2</td>
+      <td>5</td>
       <td>Complex Gateway</td>
       <td>Yes</td>
    </tr>
 </table>
+
+<h2>The Complex Gateway</h2>
