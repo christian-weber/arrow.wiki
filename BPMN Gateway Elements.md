@@ -47,7 +47,7 @@ public interface TransitionEvaluation {
 }
 ```
 
-The XML definition of the complex gateway is embedded within the <code>extensionElements<code> element.
+The XML definition of the complex gateway is embedded within the <code>extensionElements</code> element.
 ```xml
 <complexGateway id="complexgateway1" name="complex Gateway">
    <extensionElements>
