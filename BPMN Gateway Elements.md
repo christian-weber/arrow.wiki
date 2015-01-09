@@ -35,6 +35,8 @@ The Arrow framework supports the following set of Gateway elements, defined in t
 
 <h2>The exclusive Gateway</h2>
 
+The exclusive gateway defines a OR gatter element which can be used to select a sequence flow branch out of a set of possible branches.
+
 ```xml
 <exclusiveGateway id="exclusivegateway1" name="Exclusive Gateway" />
 <sequenceFlow sourceRef="exclusivegateway1" targetRef="targetElement1">
