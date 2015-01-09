@@ -35,7 +35,8 @@ The Arrow framework supports the following set of Gateway elements, defined in t
 
 <h2>The Complex Gateway</h2>
 
-`public interface TransitionEvaluation {
+`a
+public interface TransitionEvaluation {
 
     /**
      * Handles the complex gateway fork.
@@ -53,5 +54,5 @@ The Arrow framework supports the following set of Gateway elements, defined in t
      */
     boolean join(Execution execution);
 }
-
+b
 `
