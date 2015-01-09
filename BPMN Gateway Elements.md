@@ -33,6 +33,18 @@ The Arrow framework supports the following set of Gateway elements, defined in t
    </tr>
 </table>
 
+<h2>The exclusive Gateway</h2>
+
+```xml
+    <exclusiveGateway id="exclusivegateway1" name="Exclusive Gateway" />
+    <sequenceFlow sourceRef="exclusivegateway1" targetRef="servicetask2">
+    	<conditionExpression>#var == 1</conditionExpression>
+    </sequenceFlow>
+    <sequenceFlow sourceRef="exclusivegateway1" targetRef="servicetask1">
+    	<conditionExpression>#var == 2</conditionExpression>
+    </sequenceFlow>
+```
+
 <h2>The Complex Gateway</h2>
 
 The complex gateway can be used to define a joining or forking behavior by the use of a <code>TransitionEvaluation</code> instance. The <code>TransitionEvaluation</code> interface defines the two methods <code>fork</code> and <code>join</code> to define the fork and join behavior of the complex gateway.
