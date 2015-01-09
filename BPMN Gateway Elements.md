@@ -37,7 +37,10 @@ The Arrow framework supports the following set of Gateway elements, defined in t
 
 ```java
 public interface TransitionEvaluation {
-void fork(Execution execution);
-boolean join(Execution execution);
+
+   void fork(Execution execution);
+
+   boolean join(Execution execution);
+
 }
 ```
