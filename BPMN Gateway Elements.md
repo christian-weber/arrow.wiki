@@ -35,7 +35,7 @@ The Arrow framework supports the following set of Gateway elements, defined in t
 
 <h2>The exclusive Gateway</h2>
 
-The exclusive gateway defines a OR gatter element which can be used to select a sequence flow branch out of a set of possible branches.
+The exclusive gateway defines a OR gatter element which can be used to select a sequence flow branch out of a set of possible branches. The condition for the sequence flow evaluation is defined as a spring expression within the <code>conditionExpression</code> element of the <code>sequenceFlow</code> element. For further information see <a href="http://docs.spring.io/spring/docs/current/spring-framework-reference/html/expressions.html">SpEL</a>.
 
 ```xml
 <exclusiveGateway id="exclusivegateway1" name="Exclusive Gateway" />
