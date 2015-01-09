@@ -61,6 +61,22 @@ The inclusive gateway defines an AND/OR gatter element which can be used to sele
 </sequenceFlow>
 ```
 
+<h2>The event based Gateway</h2>
+
+The use case of an event based gateway is to determine an exclusive sequence flow or parallel sequence flows by evaluating the intermediate event definitions which are conntected to the event based gateway type.
+
+```xml
+<eventBasedGateway id="gateway1" eventGatewayType="Exclusive|Parallel" />
+<sequenceFlow sourceRef="gateway1" targetRef="event1" />
+<sequenceFlow sourceRef="gateway1" targetRef="event2" />
+<intermediateCatchEvent id="event1">
+   <signalEventDefinition signalRef="signal1" />
+</intermediateCatchEvent>
+<intermediateCatchEvent id="event2">
+   <messageEventDefinition messageRef="message1" />
+</intermediateCatchEvent>
+```
+
 <h2>The Complex Gateway</h2>
 
 The complex gateway can be used to define a joining or forking behavior by the use of a <code>TransitionEvaluation</code> instance. The <code>TransitionEvaluation</code> interface defines the two methods <code>fork</code> and <code>join</code> to define the fork and join behavior of the complex gateway.
