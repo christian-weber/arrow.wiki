@@ -35,6 +35,8 @@ The Arrow framework supports the following set of Gateway elements, defined in t
 
 <h2>The Complex Gateway</h2>
 
+The complex gateway can be used to define a joining or forking behavior by the use of a <code>TransitionEvaluation</code> instance. The <code>TransitionEvaluation</code> interface defines the two methods <code>fork</code> and <code>join</code> to define the fork and join behavior of the complex gateway.
+
 ```java
 public interface TransitionEvaluation {
 
