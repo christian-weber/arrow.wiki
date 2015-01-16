@@ -87,6 +87,9 @@ ManualTask a UserTask is supported by the process engine.
 <userTask id="usertask1" />
 ```
 
+The execution of a user task interrupts the process execution until the user participates by finishing
+the user task execution. A user task can be finished by the use of the ExecutionUserService.
+
 ```java
 public interface ExecutionUserService {
 
