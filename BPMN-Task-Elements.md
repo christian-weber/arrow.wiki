@@ -51,7 +51,7 @@ The Arrow framework supports the following set of Task elements which are define
 <h1>The ServiceTask</h1>
 
 A Service Task can be used to execute a external resource. A resource can be a Java Class, a spring bean
-or a SpEl expression. The XML definition of the service task is embedded within the extensionElements element.
+or a SpEL expression. The XML definition of the service task is embedded within the extensionElements element.
 
 ```xml
 <serviceTask id="servicetask1">
