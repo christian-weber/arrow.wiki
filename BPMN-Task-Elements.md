@@ -5,11 +5,11 @@ The Arrow framework supports the following set of Gateway elements which are def
 <table>
    <th>Nr</th>
    <th>Name</th>
-   <th>Description</th>
+   <th>Supported</th>
    <tr>
       <td>1</td>
       <td>ServiceTask</td>
-      <td>Executes a Java Class or spring bean</td>
+      <td>Yes</td>
    </tr>
    <tr>
       <td>2</td>
@@ -52,6 +52,9 @@ The Arrow framework supports the following set of Gateway elements which are def
 </table>
 
 <h1>The ServiceTask</h1>
+
+A Service Task can be used to execute a external resource. A resource can be a Java Class, a spring bean
+or a SpEl expression. The XML definition of the service task is embedded within the extensionElements element.
 
 ```xml
 <serviceTask id="servicetask1">
