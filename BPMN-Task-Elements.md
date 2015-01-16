@@ -86,3 +86,11 @@ ManualTask a UserTask is supported by the process engine.
 ```xml
 <userTask id="usertask1" />
 ```
+
+```java
+public interface ExecutionUserService {
+
+    void finish(Execution execution);
+
+}
+```
