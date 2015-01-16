@@ -37,4 +37,9 @@ The Arrow framework supports the following set of Gateway elements which are def
       <td>ManualTask</td>
       <td>A manual task is a user task which is not supported by the process engine</td>
    </tr>
+   <tr>
+      <td>7</td>
+      <td>ReceiveTask</td>
+      <td>ReceiveTasks interrupts a process execution until the incoming of a configured message</td>
+   </tr>
 </table>
