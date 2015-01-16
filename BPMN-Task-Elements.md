@@ -1,3 +1,5 @@
+<h1>Supported Elements</h1>
+
 The Arrow framework supports the following set of Gateway elements which are defined in the BPMN 2.0 specification.
 
 <table>
@@ -48,3 +50,15 @@ The Arrow framework supports the following set of Gateway elements which are def
       <td>A SendTask sends a message when executed</td>
    </tr>
 </table>
+
+<h1>The ServiceTask</h1>
+
+```xml
+<serviceTask id="servicetask1">
+   <extensionElements>
+      <extension:serviceClass>
+         org.arrow.test.javadelegate.OneSecondBlockingJavaDelegate
+      </extension:serviceClass>
+   </extensionElements>
+</serviceTask>
+```
