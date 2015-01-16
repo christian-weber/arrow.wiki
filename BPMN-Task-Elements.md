@@ -50,8 +50,10 @@ The Arrow framework supports the following set of Task elements which are define
 
 <h1>The ServiceTask</h1>
 
-A Service Task can be used to execute a external resource. A resource can be a Java Class, a spring bean
+A Service Task can be used to execute an external resource. A resource can be a Java Class, a spring bean
 or a SpEL expression. The XML definition of the service task is embedded within the extensionElements element.
+
+<h2>Executing a service class</h2>
 
 ```xml
 <serviceTask id="servicetask1">
@@ -59,6 +61,26 @@ or a SpEL expression. The XML definition of the service task is embedded within 
       <extension:serviceClass>
          org.arrow.test.javadelegate.OneSecondBlockingJavaDelegate
       </extension:serviceClass>
+   </extensionElements>
+</serviceTask>
+```
+
+<h2>Executing a spring bean</h2>
+
+```xml
+<serviceTask id="servicetask1">
+   <extensionElements>
+      <extension:beanName>javaDelegateBean</extension:beanName>
+   </extensionElements>
+</serviceTask>
+```
+
+<h2>Executing a SpEL expression</h2>
+
+```xml
+<serviceTask id="servicetask1">
+   <extensionElements>
+      <extension:expression>@expressionBean.execute()</extension:expression>
    </extensionElements>
 </serviceTask>
 ```
