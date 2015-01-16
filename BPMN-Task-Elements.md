@@ -77,6 +77,10 @@ or a SpEL expression. The XML definition of the service task is embedded within 
 
 <h3>Executing a SpEL expression</h3>
 
+The example shows a service task which executes a SpEL expression. The @ character is used to address
+a spring bean. In this case <code>expressionBean</code> is the name of a spring bean. The second part of the 
+SpEL expression (<code>.execute()</code>) specifies the method of the spring bean which should be executed.
+
 ```xml
 <serviceTask id="servicetask1">
    <extensionElements>
