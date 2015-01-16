@@ -100,7 +100,8 @@ public interface ExecutionUserService {
 
 <h1>The BusinessRuleTask</h1>
 
-The task type can be used to execute a drools business rule.
+The business rule task type can be used to execute a drools business rule.
+The XML definition of the business rule task is embedded within the extensionElements element.
 
 ```xml
 <businessRuleTask id="businessruletask1">
