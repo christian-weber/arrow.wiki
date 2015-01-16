@@ -42,4 +42,9 @@ The Arrow framework supports the following set of Gateway elements which are def
       <td>ReceiveTask</td>
       <td>ReceiveTasks interrupts a process execution until the incoming of a configured message</td>
    </tr>
+   <tr>
+      <td>8</td>
+      <td>SendTask</td>
+      <td>A SendTask sends a message when executed</td>
+   </tr>
 </table>
