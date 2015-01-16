@@ -92,9 +92,7 @@ the user task execution. A user task can be finished by the use of the Execution
 
 ```java
 public interface ExecutionUserService {
-
     void finish(Execution execution);
-
 }
 ```
 
@@ -116,10 +114,15 @@ The XML definition of the business rule task is embedded within the extensionEle
 
 <h1>The CallActivityTask</h1>
 
-A call activity task represents a reusable sub process
+A call activity task represents a reusable sub process.
 
 ```xml
-<callActivity id="callactivity" calledElement="callActivityTest-callactivity" />
+<definitions>
+   <process id="main-process">
+      <callActivity id="callactivity" calledElement="callActivityTest-callactivity" />
+   </process>
+   <process id="sub-process" />
+</definitions>
 ```
 
 <h1>The ManualTask</h1>
