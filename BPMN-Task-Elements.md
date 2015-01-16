@@ -1,6 +1,6 @@
 <h1>Supported Elements</h1>
 
-The Arrow framework supports the following set of Gateway elements which are defined in the BPMN 2.0 specification.
+The Arrow framework supports the following set of Task elements which are defined in the BPMN 2.0 specification.
 
 <table>
    <th>Nr</th>
