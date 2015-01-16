@@ -17,7 +17,10 @@ The Arrow framework supports the following set of Gateway elements which are def
    <tr>
       <td>3</td>
       <td>UserTask</td>
-      <td>The aim of a user task is to integrate a user for a process interaction</td>
+      <td>
+         The aim of a user task is to integrate a user for a process interaction. In contrast to a
+         ManualTask a UserTask is supported by the process engine.
+      </td>
    </tr>
    <tr>
       <td>4</td>
@@ -28,5 +31,10 @@ The Arrow framework supports the following set of Gateway elements which are def
       <td>5</td>
       <td>CallActivityTask</td>
       <td>A call activity task represents a reusable sub process</td>
+   </tr>
+   <tr>
+      <td>6</td>
+      <td>ManualTask</td>
+      <td>A manual task is a user task which is not supported by the process engine</td>
    </tr>
 </table>
