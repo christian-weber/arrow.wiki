@@ -138,7 +138,12 @@ A manual task is a user task which is not supported by the process engine
 ReceiveTasks interrupts a process execution until the incoming of a configured message
 
 ```xml
-<receiveTask id="receivetask1" messageRef="test-message"  />
+<definitions>
+   <message id="test-message" name="test-message" />
+   <process>
+      <receiveTask id="receivetask1" messageRef="test-message"  />
+   </process>
+</definitions>
 ```
 
 <h1>The SendTask</h1>
@@ -146,5 +151,10 @@ ReceiveTasks interrupts a process execution until the incoming of a configured m
 A SendTask sends a message when executed.
 
 ```xml
-<sendTask id="sendtask1" messageRef="test-message"  />
+<definitions>
+   <message id="test-message" name="test-message" />
+   <process>
+      <sendTask id="sendtask1" messageRef="test-message"  />
+   </process>
+</definitions>
 ```
