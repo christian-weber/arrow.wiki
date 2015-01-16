@@ -14,4 +14,19 @@ The Arrow framework supports the following set of Gateway elements which are def
       <td>ScriptTask</td>
       <td>Executes a JSR 202 script</td>
    </tr>
+   <tr>
+      <td>3</td>
+      <td>UserTask</td>
+      <td>The aim of a user task is to integrate a user for a process interaction</td>
+   </tr>
+   <tr>
+      <td>4</td>
+      <td>BusinessRuleTask</td>
+      <td>The task type can be used to execute a drools business rule</td>
+   </tr>
+   <tr>
+      <td>5</td>
+      <td>CallActivityTask</td>
+      <td>A call activity task represents a reusable sub process</td>
+   </tr>
 </table>
