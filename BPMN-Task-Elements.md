@@ -119,7 +119,7 @@ A call activity task represents a reusable sub process.
 ```xml
 <definitions>
    <process id="main-process">
-      <callActivity id="callactivity" calledElement="callActivityTest-callactivity" />
+      <callActivity id="callactivity" calledElement="sub-process" />
    </process>
    <process id="sub-process" />
 </definitions>
