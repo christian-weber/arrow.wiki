@@ -19,10 +19,7 @@ The Arrow framework supports the following set of Gateway elements which are def
    <tr>
       <td>3</td>
       <td>UserTask</td>
-      <td>
-         The aim of a user task is to integrate a user for a process interaction. In contrast to a
-         ManualTask a UserTask is supported by the process engine.
-      </td>
+      <td>Yes</td>
    </tr>
    <tr>
       <td>4</td>
@@ -66,7 +63,7 @@ or a SpEl expression. The XML definition of the service task is embedded within 
 </serviceTask>
 ```
 
-<h1>ScriptTask</h1>
+<h1>The ScriptTask</h1>
 
 A script task executes a JSR 202 script. At the moment the following script languages are supported:
 <ul>
@@ -79,4 +76,13 @@ A script task executes a JSR 202 script. At the moment the following script lang
       println 'Test'
    </script>
 </scriptTask>
+```
+
+<h1>The UserTask</h1>
+
+The aim of a user task is to integrate a user for a process interaction. In contrast to a
+ManualTask a UserTask is supported by the process engine.
+
+```xml
+<userTask id="usertask1" />
 ```
