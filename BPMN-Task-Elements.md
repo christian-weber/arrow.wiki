@@ -24,27 +24,27 @@ The Arrow framework supports the following set of Gateway elements which are def
    <tr>
       <td>4</td>
       <td>BusinessRuleTask</td>
-      <td>The task type can be used to execute a drools business rule</td>
+      <td>Yes</td>
    </tr>
    <tr>
       <td>5</td>
       <td>CallActivityTask</td>
-      <td>A call activity task represents a reusable sub process</td>
+      <td>Yes</td>
    </tr>
    <tr>
       <td>6</td>
       <td>ManualTask</td>
-      <td>A manual task is a user task which is not supported by the process engine</td>
+      <td>Yes</td>
    </tr>
    <tr>
       <td>7</td>
       <td>ReceiveTask</td>
-      <td>ReceiveTasks interrupts a process execution until the incoming of a configured message</td>
+      <td>Yes</td>
    </tr>
    <tr>
       <td>8</td>
       <td>SendTask</td>
-      <td>A SendTask sends a message when executed</td>
+      <td>Yes</td>
    </tr>
 </table>
 
@@ -96,4 +96,51 @@ public interface ExecutionUserService {
     void finish(Execution execution);
 
 }
+```
+
+<h1>The BusinessRuleTask</h1>
+
+The task type can be used to execute a drools business rule.
+
+```xml
+<businessRuleTask id="businessruletask1">
+   <extensionElements>
+      <extension:ruleFormat format="drools"/>
+      <extension:ruleSource source="HelloWorldKS"/>
+      <extension:ruleData name="list" type="global"/>
+      <extension:ruleData name="message" type="local"/>
+   </extensionElements>
+</businessRuleTask>
+```
+
+<h1>The CallActivityTask</h1>
+
+A call activity task represents a reusable sub process
+
+```xml
+<callActivity id="callactivity" calledElement="callActivityTest-callactivity" />
+```
+
+<h1>The ManualTask</h1>
+
+A manual task is a user task which is not supported by the process engine
+
+```xml
+<manualTask id="manualtask1" />
+```
+
+<h1>The ReceiveTask</h1>
+
+ReceiveTasks interrupts a process execution until the incoming of a configured message
+
+```xml
+<receiveTask id="receivetask1" messageRef="test-message"  />
+```
+
+<h1>The SendTask</h1>
+
+A SendTask sends a message when executed.
+
+```xml
+<sendTask id="sendtask1" messageRef="test-message"  />
 ```
