@@ -14,7 +14,7 @@ The Arrow framework supports the following set of Gateway elements which are def
    <tr>
       <td>2</td>
       <td>ScriptTask</td>
-      <td>Executes a JSR 202 script</td>
+      <td>Yes</td>
    </tr>
    <tr>
       <td>3</td>
@@ -64,4 +64,19 @@ or a SpEl expression. The XML definition of the service task is embedded within 
       </extension:serviceClass>
    </extensionElements>
 </serviceTask>
+```
+
+<h1>ScriptTask</h1>
+
+A script task executes a JSR 202 script. At the moment the following script languages are supported:
+<ul>
+   <li>groovy</li>
+</ul>
+
+```xml
+<scriptTask id="scripttask1" scriptFormat="groovy">
+   <script>
+      println 'Test'
+   </script>
+</scriptTask>
 ```
