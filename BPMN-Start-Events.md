@@ -53,7 +53,17 @@ The <code>id</code> argument of the <code>startProcessById</code> method represe
 ```
 
 <h1>The ConditionalStartEvent</h1>
-The trigger of a ConditionalStartEvent is a spring bean of type business condition.
+The trigger of a ConditionalStartEvent is represented by a spring bean of type <code>BusinessCondition</code>. The xml definition of a ConditionalStartEvent is linked with a <code>BusinessCondition</code> bean by the beanName of the spring bean.
+
+```xml
+<startEvent id="startevent1" >
+   <conditionalEventDefinition>
+      <condition>beanName</condition>
+   </conditionalEventDefinition>
+</startEvent>
+```
+
+A concrete BusinessCondition bean implements an evaluate method which determines if the start event should be invoked or not. In order to use a set of arguments for the evaluation the <code>BusinessConditionContext</code> instance can be used to transfer additional information.
 
 ```java
 public interface BusinessCondition {
@@ -78,10 +88,3 @@ public interface BusinessCondition {
 }
 ```
 
-```xml
-<startEvent id="startevent1" >
-   <conditionalEventDefinition>
-      <condition>beanName</condition>
-   </conditionalEventDefinition>
-</startEvent>
-```
