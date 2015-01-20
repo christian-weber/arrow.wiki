@@ -53,7 +53,7 @@ The <code>id</code> argument of the <code>startProcessById</code> method represe
 ```
 
 <h1>The ConditionalStartEvent</h1>
-The trigger of a ConditionalStartEvent is represented by a spring bean of type <code>BusinessCondition</code>. The xml definition of a ConditionalStartEvent is linked with a <code>BusinessCondition</code> bean by the beanName of the spring bean.
+The trigger of a ConditionalStartEvent is represented by a spring bean of type <code>BusinessCondition</code>. The xml definition of a ConditionalStartEvent is linked with a <code>BusinessCondition</code> spring bean by the beanName.
 
 ```xml
 <startEvent id="startevent1" >
