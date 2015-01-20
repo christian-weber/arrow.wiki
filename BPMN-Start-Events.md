@@ -33,3 +33,15 @@
       <td>Yes</td>
    </tr>
 </table>
+
+<h1>The NoneStartEvent</h1>
+
+The NoneStartEvent has no defined trigger. This means that the process starts when the start event is invoked.
+NoneStartEvents can be invoked by the <code>RuntimeService</code>.
+
+´´´java
+public interface RuntimeService {
+   Future<ProcessInstance> startProcessById(String id);
+   Future<ProcessInstance> startProcessById(String id, Map<String, Object> variables);
+}
+´´´
