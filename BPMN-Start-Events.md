@@ -154,3 +154,19 @@ The <code>timeDate</code> defines the time when to start the process after deplo
    </timerEventDefinition>
 </startEvent>
 ```
+
+<h1>The MultipleStartEvent</h1>
+
+The MultipleStartEvent defines a combination of various other start event types. MultipleStartEvent types defines two different execution scenarios:
+<ul>
+   <li>parallelMultiple</li>
+   <li>non parallelMultiple</li>
+</ul>
+If a MultipleStartEvent is defined as <code>parallelMultiple</code> then all start event definitions have to be invoked to trigger the process. In contrast to that a MultipleStartEvent in non parallel multiple mode triggers the process if one of the defined start events is invoked.
+
+```xml
+<startEvent id="startevent" parallelMultiple="true|false">
+   <signalEventDefinition signalRef="signal" />
+   <messageEventDefinition messageRef="message" />
+</startEvent>
+```
