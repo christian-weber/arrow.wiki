@@ -7,4 +7,29 @@
       <td>NoneStartEvent</td>
       <td>Yes</td>
    </tr>
+   <tr>
+      <td>2</td>
+      <td>ConditionalStartEvent</td>
+      <td>Yes</td>
+   </tr>
+   <tr>
+      <td>3</td>
+      <td>MessageStartEvent</td>
+      <td>Yes</td>
+   </tr>
+   <tr>
+      <td>4</td>
+      <td>SignalStartEvent</td>
+      <td>Yes</td>
+   </tr>
+   <tr>
+      <td>5</td>
+      <td>TimerStartEvent</td>
+      <td>Yes</td>
+   </tr>
+   <tr>
+      <td>6</td>
+      <td>MultipleStartEvent</td>
+      <td>Yes</td>
+   </tr>
 </table>
