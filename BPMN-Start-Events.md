@@ -72,3 +72,24 @@ public interface BusinessCondition {
 }
 ```
 
+<h1>The MessageStartEvent</h1>
+
+A MessageStartEvents starts a process when a message from a participant arrives. A start event message can be send by invoking the startProcessByMessage method of the <code>RuntimeService</code> instance.
+
+```java
+public interface RuntimeService {
+	Future<ProcessInstance> startProcessByMessage(String messageRef);
+	Future<ProcessInstance> startProcessByMessage(String messageRef, Map<String, Object> variables);
+}
+```
+The message reference of a message start event is defined within the <code>messageEventDefinition</code> element of the <code>startEvent</code> tag.
+
+```xml
+<message id="message" name="message" />
+  
+<process id="process-id" isExecutable="true">
+   <startEvent id="startevent1" >
+      <messageEventDefinition messageRef="message" />
+   </startEvent>
+</process>
+```
