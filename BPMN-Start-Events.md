@@ -51,3 +51,29 @@ The <code>id</code> argument of the <code>startProcessById</code> method represe
 ```xml
 <process id="process-id" isExecutable="true" />
 ```
+
+<h1>The ConditionalStartEvent</h1>
+The trigger of a ConditionalStartEvent is a spring bean of type business condition.
+
+```java
+public interface BusinessCondition {
+
+    boolean evaluate(BusinessConditionContext context);
+    String getBeanName();
+
+    public static class BusinessConditionContext {
+
+        private final Map<String, Object> variables = new HashMap<>();
+
+        public Map<String, Object> getVariables() {
+            return variables;
+        }
+
+        public void addVariable(String key, Object value) {
+            this.variables.put(key, value);
+        }
+
+    }
+
+}
+```
