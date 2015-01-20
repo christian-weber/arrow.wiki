@@ -120,11 +120,9 @@ The signalreference of a signalstart event is defined within the <code>signalEve
 
 A TimerStartEvent can be triggered by a specific time-date or a specific cycle.
 
-ISO-8601 Trigger, Cron-Trigger
-
 <h3>timeDuration execution</h3>
 
-The <code>timeDuration</code> defines the amount of time which should be used as a delay to start the process after deployment. The time duration setting is defined within the <code>timerEventDefinition</code> element of the <code>startEvent</code>.
+The <code>timeDuration</code> defines the amount of time which should be used as a delay to start the process after deployment. The time duration setting is defined within the <code>timerEventDefinition</code> element of the <code>startEvent</code>. This setting can be defined in form of a ISO-8601 or Cron Trigger.
 
 ```xml
 <startEvent id="startevent1" >
@@ -134,6 +132,10 @@ The <code>timeDuration</code> defines the amount of time which should be used as
 </startEvent>
 ```
 
+<h3>timeCycle execution</h3>
+
+The <code>timeCycle</code> defines the amount of time which should be used as a timer to start the process continuously. The time cycle setting is defined within the <code>timerEventDefinition</code> element of the <code>startEvent</code>. This setting can be defined in form of a ISO-8601 or Cron Trigger.
+
 ```xml
 <startEvent id="startevent1" >
    <timerEventDefinition>
@@ -141,6 +143,9 @@ The <code>timeDuration</code> defines the amount of time which should be used as
    </timerEventDefinition>
 </startEvent>
 ```
+
+<h3>timeDate execution</h3>
+The <code>timeDate</code> defines the time when to start the process after deployment. The time date setting is defined within the <code>timerEventDefinition</code> element of the <code>startEvent</code>. This setting can be defined in form of a ISO-8601 or Cron Trigger.
 
 ```xml
 <startEvent id="startevent1" >
