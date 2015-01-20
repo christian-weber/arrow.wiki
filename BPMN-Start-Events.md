@@ -67,24 +67,8 @@ A concrete BusinessCondition bean implements an evaluate method which determines
 
 ```java
 public interface BusinessCondition {
-
     boolean evaluate(BusinessConditionContext context);
     String getBeanName();
-
-    public static class BusinessConditionContext {
-
-        private final Map<String, Object> variables = new HashMap<>();
-
-        public Map<String, Object> getVariables() {
-            return variables;
-        }
-
-        public void addVariable(String key, Object value) {
-            this.variables.put(key, value);
-        }
-
-    }
-
 }
 ```
 
