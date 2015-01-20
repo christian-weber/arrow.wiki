@@ -45,3 +45,9 @@ public interface RuntimeService {
    Future<ProcessInstance> startProcessById(String id, Map<String, Object> variables);
 }
 ```
+
+The <code>id</code> argument of the <code>startProcessById</code> method represents the ID of the BPMN business process.
+
+```xml
+<process id="process-id" isExecutable="true" />
+```
