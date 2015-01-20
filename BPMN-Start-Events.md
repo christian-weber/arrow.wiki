@@ -115,3 +115,37 @@ The signalreference of a signalstart event is defined within the <code>signalEve
    </startEvent>
 </process>
 ```
+
+<h1>The TimerStartEvent</h1>
+
+A TimerStartEvent can be triggered by a specific time-date or a specific cycle.
+
+ISO-8601 Trigger, Cron-Trigger
+
+<h3>timeDuration execution</h3>
+
+The <code>timeDuration</code> defines the amount of time which should be used as a delay to start the process after deployment. The time duration setting is defined within the <code>timerEventDefinition</code> element of the <code>startEvent</code>.
+
+```xml
+<startEvent id="startevent1" >
+   <timerEventDefinition>
+      <timeDuration>PT1S</timeDuration>
+   </timerEventDefinition>
+</startEvent>
+```
+
+```xml
+<startEvent id="startevent1" >
+   <timerEventDefinition>
+      <timeCycle>PT1S</timeCycle>
+   </timerEventDefinition>
+</startEvent>
+```
+
+```xml
+<startEvent id="startevent1" >
+   <timerEventDefinition>
+      <timeDate>PT1S</timeDate>
+   </timerEventDefinition>
+</startEvent>
+```
