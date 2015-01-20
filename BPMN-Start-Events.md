@@ -77,3 +77,11 @@ public interface BusinessCondition {
 
 }
 ```
+
+```xml
+<startEvent id="startevent1" >
+   <conditionalEventDefinition>
+      <condition>beanName</condition>
+   </conditionalEventDefinition>
+</startEvent>
+```
