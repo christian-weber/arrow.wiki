@@ -46,7 +46,7 @@ public interface RuntimeService {
 }
 ```
 
-The <code>id</code> argument of the <code>startProcessById</code> method represents the ID of the BPMN business process.
+The <code>id</code> argument of the <code>startProcessById</code> method represents the ID of the BPMN business process. This ID has to be unique among all deployed business models.
 
 ```xml
 <process id="process-id" isExecutable="true" />
